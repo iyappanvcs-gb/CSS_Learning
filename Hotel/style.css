@@ -1,0 +1,117 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+}
+nav
+{
+    background-color: black;
+    color: white;
+    text-align: center;
+    border: 5px;
+    border-color: black;
+    padding: 20px;
+}
+
+ul,li
+{
+    display: inline;
+}
+li
+{
+    color: gray;
+     cursor: pointer;
+   
+}
+li:hover
+{
+    color: white;
+      
+}
+
+.header
+{
+    padding-bottom: 15px;
+}
+.img1
+{
+    border-width: 2px;
+    border-color: black;
+    border-style: solid;
+    display: inline-block;
+    width: 275px;  
+    height: 250px;
+    
+}
+.img2
+{
+    border-width: 2px;
+    border-color: black;
+    border-style: solid;
+    display: inline-block;
+    width: 290px;  
+    height: 250px;
+}
+.foodimg
+{
+    padding-left: 30px;
+    text-align: center;
+}
+.btn1
+{
+    color: gray;
+    cursor: pointer;
+}
+.btn1:hover
+{
+    color: white;
+}
+.contact
+{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-top: 15px;
+    margin-top: 10px;
+    border-width: 2px;
+    border-color: black;
+    border-style: solid;
+  
+}
+.submit1
+{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 60px;
+   
+  
+}
+.tbl
+{
+    text-align: center;
+    display: inline;
+
+}
+.p1
+{
+    color: gray;
+     cursor: pointer;
+   
+}
+.p1:hover
+{
+    color: white;
+      
+}
+
+.btn2
+{
+    color: black;
+    cursor: pointer;
+}
+.btn2:hover
+{
+    color: gray;
+}

@@ -1,0 +1,60 @@
+
+.one
+{
+    background-color: black;
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+}
+.two
+{
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+
+}
+.three
+{
+    background-color: blue;
+    display: inline;
+}
+.four{
+    background-color: yellow;
+    display: inline;
+}
+.five
+{
+    background-color: black;
+    color: white;
+    display: inline;
+    margin-right: 20px;
+}
+.six
+{
+    background-color: black;
+    color: white;
+    display: inline;
+    margin-right: 20px;
+}
+.seven
+{
+    background-color: black;
+    color: white;
+    display: inline;
+    margin-right: 20px;
+}
+nav
+{
+background-color: black; 
+   color: white;
+   padding: 10px;
+}
+h2,ul,li
+{   
+   display: inline;  
+}
+ul
+{
+    padding-left: 60%;
+}
